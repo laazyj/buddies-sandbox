@@ -1,0 +1,2 @@
+# Workflow and Dependabot changes can affect what CI runs and which credentials it gets.
+/.github/ @laazyj
