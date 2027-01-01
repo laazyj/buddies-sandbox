@@ -1,7 +1,7 @@
 # One PR per dependency (no groups), daily, so every DependaBuddy policy path gets
 # exercised. ms and picocolors both change the lockfile, so merging one makes the other
-# conflict: the case buddies#31 handles. A GitHub Actions update needs its code owner's
-# review, so it's the case of a PR that waits for an approval (buddies#149).
+# conflict, which has to wait for a later run (buddies#31, buddies#149). A GitHub Actions update needs its code owner's
+# review, so it's the case of a PR that waits for an approval.
 version: 2
 updates:
   - package-ecosystem: npm
