@@ -1,8 +1,7 @@
 # One PR per dependency (no groups), daily, so every DependaBuddy policy path gets
-# exercised: production patch (lodash), development minor (prettier, picocolors),
-# development patch (ms), production minor (yaml), major (typescript), and a GitHub
-# Actions major (actions/checkout). ms and picocolors both change the lockfile, so
-# merging one makes the other conflict: the case buddies#31 handles.
+# exercised. ms and picocolors both change the lockfile, so merging one makes the other
+# conflict: the case buddies#31 handles. A GitHub Actions update needs its code owner's
+# review, so it's the case of a PR that waits for an approval (buddies#149).
 version: 2
 updates:
   - package-ecosystem: npm
